@@ -13,13 +13,17 @@ public class maintenance {
         this.brand = brand;
     }
 
+    public void sound(){
+        System.out.println("Broom Broom");
+    }
+
     public static void main(String[] args) {
         maintenance maintain = new maintenance("B-wan", 51000, "Honda");
 
         System.out.println(maintain.name);
         System.out.println(maintain.odometer);
         System.out.println(maintain.brand);
-
+        maintain.sound();
     }
 }
 
